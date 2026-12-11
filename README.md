@@ -1,1 +1,0 @@
-# smart-template-hub-privacy
